@@ -1,0 +1,3 @@
+Return_ID,Order_ID,Reason,Return_Date,Refund_Amount
+R001,1003,Damaged Product,2026-07-05,2700
+R002,1005,Wrong Product,2026-07-07,6000

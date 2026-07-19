@@ -1,0 +1,6 @@
+Product_ID,Warehouse,Stock,Reorder_Level
+P001,Mumbai,45,10
+P002,Pune,60,15
+P003,Delhi,120,30
+P004,Bengaluru,180,50
+P005,Ahmedabad,25,10

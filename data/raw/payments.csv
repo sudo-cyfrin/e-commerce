@@ -1,0 +1,9 @@
+Payment_ID,Order_ID,Payment_Method,Payment_Status,Payment_Date
+PAY001,1001,Credit Card,Success,2026-07-01
+PAY002,1002,UPI,Success,2026-07-02
+PAY003,1003,Cash on Delivery,Pending,2026-07-02
+PAY004,1004,Debit Card,Success,2026-07-03
+PAY005,1005,UPI,Success,2026-07-04
+PAY006,1006,Credit Card,Failed,2026-07-05
+PAY007,1007,Net Banking,Success,2026-07-06
+PAY008,1008,UPI,Success,2026-07-06

@@ -1,0 +1,6 @@
+{
+  "name": "E-Commerce Cloud BI Workspace",
+  "description": "An enterprise-grade Business Intelligence workspace & dashboard simulator featuring an interactive Power BI emulator, live Python ETL pipeline simulator, SQL query editor, and complete architecture documentation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
